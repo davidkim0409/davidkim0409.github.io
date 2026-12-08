@@ -16,7 +16,7 @@ h1, h2, h3 {
 }
 
 h1 {
-  font-size: 28px;
+  font-size: 30px;
   font-weight: 500;
   color: $color-heading;
   margin: 0 0 20px;
@@ -81,12 +81,57 @@ strong {
 }
 
 small {
-  font-size: 11px;
+  font-size: 13px;
 }
 
-// Secondary text in the main content (experience dates, the blog link): a bit smaller than body text
+// Secondary text in the main content (experience dates, the blog link): a bit smaller than body text (18px)
 .meta {
-  font-size: 13px;
+  font-size: 15px;
+}
+
+// Light/dark toggle, fixed to the top-right corner. Shows a moon in light mode, a sun in dark mode.
+.theme-toggle {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 10;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid $color-border;
+  border-radius: 50%;
+  background: white;
+  color: $color-heading;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  transition: transform 0.15s;
+
+  &:hover {
+    transform: scale(1.1);
+  }
+
+  .fa-sun {
+    display: none;
+  }
+
+  @include dark {
+    border-color: #3a3c4a;
+    background: $dark-bg;
+    color: $dark-accent;
+
+    .fa-sun {
+      display: inline;
+    }
+
+    .fa-moon {
+      display: none;
+    }
+  }
+}
+
+@include dark {
+  color-scheme: dark;
 }
 
 img {
@@ -153,7 +198,7 @@ position {
 }
 
 email {
-  font-size: 14px;
+  font-size: 15px;
   font-family: "Ubuntu Mono", monospace;
 }
 

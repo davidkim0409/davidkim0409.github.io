@@ -22,11 +22,26 @@ $dark-accent: rgb(62, 183, 240);
 $tablet: "print, screen and (max-width: 960px)";
 $phone: "print, screen and (max-width: 480px)";
 
-// Wraps its content in a dark-mode media query (and drops it when $dark-mode is false).
+// Dark mode is on when <html data-theme="dark">. A script in the page head sets
+// it from the visitor's saved choice (the toggle button), else from the system
+// setting.
+$dark-root: 'html[data-theme="dark"]';
+
+// Scopes its content to dark mode (and drops it when $dark-mode is false).
 @mixin dark {
   @if $dark-mode {
-    @media (prefers-color-scheme: dark) {
-      @content;
+    @if not & {
+      #{$dark-root} {
+        @content;
+      }
+    } @else if "#{&}" == ":root" {
+      @at-root :root[data-theme="dark"] {
+        @content;
+      }
+    } @else {
+      @at-root #{selector-nest($dark-root, &)} {
+        @content;
+      }
     }
   }
 }
