@@ -1,0 +1,17 @@
+# Add publications under "main". To show the Publications section, re-add
+#   {% include_relative _includes/publications.md %}
+# to the end of index.md.
+#
+# Example entry:
+#  - title: "Paper Title"
+#    authors: <strong>Sung Jae Kim</strong>, Co-Author, Advisor
+#    conference_short: ICRA
+#    conference: IEEE International Conference on Robotics and Automation <strong>(ICRA)</strong>, 2027.
+#    pdf: https://arxiv.org/pdf/xxxx.xxxxx.pdf
+#    code: https://github.com/davidkim0409/repo
+#    page: https://project-page-url/
+#    bibtex: ./assets/files/bibtex.txt
+#    image: ./assets/img/teaser.webp
+#    notes: Oral Presentation
+
+main: []

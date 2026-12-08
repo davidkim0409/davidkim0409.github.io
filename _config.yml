@@ -1,0 +1,57 @@
+# Basic Information
+title: Sung Jae Kim
+position: Undergraduate Student, Computer Science
+affiliation: Yonsei University
+affiliation_link: https://www.yonsei.ac.kr/
+email: davidkim0409 (at) yonsei.ac.kr
+
+# Search Engine Optimization (SEO)
+# The following information is used to improve the website traffic from search engines, e.g., Google.
+keywords: Sung Jae Kim, Yonsei University, Computer Science
+description: Personal homepage of Sung Jae Kim, an undergraduate student in Computer Science at Yonsei University.
+canonical: https://davidkim0409.github.io/
+
+# Links
+# If you don't need one of them, you may delete the corresponding line.
+google_scholar: coming-soon   # replace with your profile URL when ready
+cv_link: coming-soon          # replace with assets/files/curriculum_vitae.pdf once the CV is added
+github_link: https://github.com/davidkim0409
+linkedin: https://www.linkedin.com/in/sungjae-kim-ab7565429/
+blog_link: coming-soon        # used by "Check it out!" in index.md; replace with your blog URL when ready
+# twitter: https://twitter.com/
+
+# Images (e.g., your profile picture and your website's favicon)
+# "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
+avatar: ./assets/img/avatar.png
+favicon: ./assets/img/favicon.png
+favicon_dark: ./assets/img/favicon-dark.png
+
+# Footnote
+# You may use this option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
+enable_footnote: true
+
+# Auto Dark Mode
+# You may use this option to disable the automatic dark theme.
+auto_dark_mode: true
+
+# Font
+# You may use this option to choose between Serif and Sans Serif fonts.
+font: "Serif" # or "Sans Serif"
+
+# Google Analytics ID
+# Uncomment the line below and fill in your Google Analytics 4 measurement ID (G-XXXXXXXXXX) to enable it.
+# google_analytics: G-XXXXXXXXXX
+
+
+# The following files will be removed from the generated website.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - README_zh_Hans.md
+  - README_zh_Hant.md
+  - README_de.md
+  - LICENSE
+  - minimal-light.gemspec
+  - html_source_file/
+  - vendor/
